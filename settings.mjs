@@ -12,7 +12,7 @@ const sections = [
 ];
 
 const localKeys = ['note','tasks','favorites','recent','theme','look','focus','focus-goal','game2048','best2048','comparison','site-preferences','fluid-settings'];
-const draftKeys = ['whiteboard','markdown','mindmap','diagram','signature','textcard'];
+const draftKeys = ['whiteboard','markdown','mindmap','diagram','signature','textcard','xiaohongshu-collection'];
 
 function select(name,options,value,description) {
   return `<span class="preference-select"><select id="pref-${name}" name="${name}" aria-describedby="${description}">${options.map(([id,label])=>
