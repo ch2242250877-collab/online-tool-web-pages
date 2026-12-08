@@ -1,0 +1,209 @@
+.divination {
+  --game-dark: #272622;
+  --game-light: #f0e6cd;
+  --game-brass: #d2b476;
+  --game-line: #605648;
+  container-type: inline-size;
+  display: grid;
+  gap: 16px;
+  max-width: 1040px;
+  margin-inline: auto;
+}
+.divination-controls, .divination-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.divination-controls { justify-content: space-between; }
+.divination-controls button[aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.divination-controls button[aria-disabled="true"] { opacity: .65; cursor: default; }
+.divination-switch { display: inline-flex; align-items: center; gap: 6px; }
+.divination-switch input { accent-color: var(--accent); }
+.divination-status, .divination-note { color: var(--muted); margin: 0; }
+.divination-note p { max-width: 65ch; }
+.divination-note summary { cursor: pointer; width: fit-content; }
+.tarot-table, .coin-tray {
+  background: var(--game-dark);
+  color: var(--game-light);
+  border: 1px solid var(--game-line);
+  border-radius: 16px;
+}
+.tarot-table { padding: clamp(16px,5cqi,48px); }
+.tarot-spread {
+  display: grid;
+  grid-template-columns: minmax(0,160px);
+  justify-content: center;
+  gap: clamp(8px,4cqi,32px);
+}
+.tarot-spread.three { grid-template-columns: repeat(3,minmax(0,160px)); }
+.tarot-place { display: grid; gap: 8px; }
+.tarot-position { font-size: .875rem; color: var(--game-light); }
+.tarot-card {
+  width: 100%;
+  aspect-ratio: 2 / 3.2;
+  border: 0;
+  border-radius: 12px;
+  padding: 0;
+  color: var(--game-brass);
+  background: transparent;
+  cursor: pointer;
+  perspective: 900px;
+}
+.tarot-card:focus-visible { outline: 2px solid var(--game-light); outline-offset: 4px; }
+.tarot-card[aria-disabled="true"] { cursor: default; }
+.tarot-card-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 480ms cubic-bezier(.22,.85,.3,1);
+}
+.tarot-card:hover:not(.is-open) .tarot-card-inner { transform: translateY(-4px); }
+.tarot-card.is-open .tarot-card-inner { transform: rotateY(180deg); }
+.tarot-side {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #a18a62;
+  backface-visibility: hidden;
+}
+.tarot-side::before {
+  content: '';
+  position: absolute;
+  inset: 6%;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  opacity: .55;
+  pointer-events: none;
+}
+.tarot-back { background: #3b302b; }
+.tarot-medallion {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 56%;
+  aspect-ratio: 1;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+.tarot-medallion::before, .tarot-medallion::after, .tarot-medallion i {
+  content: '';
+  position: absolute;
+  width: 62%;
+  aspect-ratio: 1;
+  border: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+.tarot-medallion::after { transform: rotate(0); }
+.tarot-medallion i { width: 22%; background: var(--game-brass); }
+.tarot-front {
+  grid-template-rows: auto minmax(0,1fr) auto;
+  padding: 14% 7%;
+  background: #202b2a;
+  transform: rotateY(180deg);
+}
+.tarot-mark { line-height: 1; font-variant-numeric: tabular-nums; }
+.tarot-front canvas { width: 100%; aspect-ratio: 1; max-height: 100%; object-fit: contain; }
+.tarot-card.is-reversed canvas { transform: rotate(180deg); }
+.tarot-name { font-size: clamp(.725rem,2.3cqi,1.15rem); font-weight: 700; }
+.tarot-reading, .iching-results { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,200px),1fr)); gap: 16px; }
+.tarot-reading:empty, .iching-results:empty { display: none; }
+.tarot-reading article, .iching-result { border-block-start: 1px solid var(--line); padding-block: 12px 4px; }
+.tarot-reading h2, .iching-result h2 { margin: 4px 0; font-size: 1.3rem; }
+.tarot-reading p, .iching-result p { margin: 0; color: var(--muted); }
+.iching-layout { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 24px; }
+.coin-tray {
+  display: grid;
+  place-content: center;
+  gap: 24px;
+  min-height: 300px;
+  padding: 24px 16px;
+  perspective: 750px;
+  text-align: center;
+}
+.coin-tray p { margin: 0; font-variant-numeric: tabular-nums; }
+.coin-objects { display: flex; justify-content: center; gap: clamp(8px,2cqi,24px); }
+.coin-object {
+  position: relative;
+  width: clamp(52px,10cqi,96px);
+  aspect-ratio: 1;
+  transform-style: preserve-3d;
+}
+.coin-object.coin-back { transform: rotateX(180deg); }
+.copper-coin {
+  position: absolute;
+  inset: 0;
+  border: 3px solid #8e6037;
+  outline: 1px solid #d3a365;
+  border-radius: 50%;
+  background: #d6a769;
+  color: #39251a;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: repeat(3,1fr);
+  place-items: center;
+  padding: 4%;
+  font-family: var(--display-font,serif);
+  font-weight: 700;
+  font-size: clamp(.75rem,2.8cqi,1.35rem);
+  line-height: 1;
+  backface-visibility: hidden;
+}
+.copper-coin::before {
+  content: '';
+  position: absolute;
+  inset: 5%;
+  border: 1px dotted #93653c;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.copper-coin i { width: 26%; aspect-ratio: 1; background: var(--game-dark); border: 1px solid #8e6037; }
+.copper-coin.back { background: #ba8855; transform: rotateX(180deg); }
+.iching-sheet h2 { font-size: 1rem; margin: 0 0 8px; }
+.iching-lines { display: flex; flex-direction: column-reverse; padding: 0; list-style-type: none; margin: 0; }
+.iching-lines li {
+  display: grid;
+  grid-template-columns: 3em minmax(48px,1fr) 6em;
+  gap: 8px;
+  align-items: center;
+  border-block-start: 1px solid var(--line);
+  padding: 8px 0;
+  color: var(--muted);
+  font-size: .875rem;
+}
+.iching-mark { display: flex; height: 5px; gap: 14%; color: var(--text,var(--ink)); }
+.iching-mark i { flex: 1; background: currentColor; }
+.iching-mark.solid { gap: 0; }
+.iching-mark.empty { opacity: .22; height: 1px; }
+.iching-lines .just-cast .iching-mark { color: var(--accent); animation: reveal-line 300ms cubic-bezier(.22,1,.36,1) both; }
+.iching-result { display: grid; grid-template-columns: 48px 1fr; gap: 16px; }
+.iching-symbol { display: grid; gap: 5px; align-content: start; padding-top: 6px; }
+@keyframes reveal-line { from { transform: scaleX(.45); opacity: .35; } to { transform: scaleX(1); opacity: 1; } }
+.board2048 { position: relative; }
+.tile-ghost { pointer-events: none; position: absolute; z-index: 1; }
+.tile-revealed { animation: tile-revealed 180ms cubic-bezier(.22,1,.36,1); }
+.tile-merged { animation: tile-merged 220ms cubic-bezier(.22,1,.36,1); }
+.mine-cell.just-opened { animation: mine-open 220ms cubic-bezier(.22,1,.36,1) both; animation-delay: var(--cell-delay,0ms); }
+.mine-cell.just-flagged { animation: tile-revealed 200ms cubic-bezier(.22,1,.36,1); }
+@keyframes tile-revealed { from { transform: scale(.7); opacity: .45; } to { transform: scale(1); opacity: 1; } }
+@keyframes tile-merged { 45% { transform: scale(1.1); } }
+@keyframes mine-open { from { transform: scale(.87); opacity: .6; } to { transform: scale(1); opacity: 1; } }
+@container (max-width: 600px) {
+  .iching-layout { grid-template-columns: 1fr; gap: 16px; }
+  .coin-tray { min-height: 212px; gap: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tarot-card-inner { transition: none; }
+  .iching-lines .just-cast .iching-mark, .tile-revealed, .tile-merged, .mine-cell.just-opened, .mine-cell.just-flagged { animation: none; }
+}
+[data-motion="reduce"] .tarot-card-inner { transition: none; }
+[data-motion="reduce"] :is(.iching-lines .just-cast .iching-mark, .tile-revealed, .tile-merged, .mine-cell.just-opened, .mine-cell.just-flagged) { animation: none; }

@@ -26,7 +26,11 @@ const additions=[
  {id:'breakout',name:'打砖块',desc:'接住弹球、清空砖块。支持键盘和触屏，多个关卡随手玩。',icon:'grid',category:'games',tags:'打砖块 breakout 小游戏 移植'},
  {id:'tetris',name:'俄罗斯方块',desc:'经典下落方块，旋转、消行。支持触屏按钮，随时暂停。',icon:'grid',category:'games',tags:'俄罗斯方块 tetris 小游戏 移植'}
 ].map(t=>({...t,external:false,project:t.id,kindLabel:'站内使用'}));
-export const tools=[...creative,...native,...additions,...resources.filter(r=>r.id!=='2048').map(r=>({...r,desc:r.description,icon:r.category==='skills'?'bolt':r.category==='agents'?'code':'grid',tags:r.tags.join(' ')}))];
+const tableGames=[
+ {id:'tarot',name:'塔罗牌',desc:'洗牌、翻牌，从 78 张牌里抽一张，或试试三张牌阵。',icon:'moon',tags:'小游戏 塔罗 Tarot 单张 三张 翻牌'},
+ {id:'iching',name:'铜钱算卦',desc:'每次抛三枚铜钱，从初爻排到上爻，读本卦和变卦。',icon:'hash',tags:'小游戏 算卦 周易 六爻 铜钱 I Ching'}
+].map(t=>({...t,category:'games',external:false,kindLabel:'站内使用'}));
+export const tools=[...creative,...tableGames,...native,...additions,...resources.filter(r=>r.id!=='2048').map(r=>({...r,desc:r.description,icon:r.category==='skills'?'bolt':r.category==='agents'?'code':'grid',tags:r.tags.join(' ')}))];
 export const formatStars=n=>n>=1000?(n/1000).toFixed(1)+'k':String(n);
 export function searchTools(list,query){const terms=query.toLowerCase().trim().split(/\s+/);return list.filter(t=>terms.every(word=>(t.name+' '+t.desc+' '+t.tags).toLowerCase().includes(word)));}
 export function validateDiagram(text){if(!text.trim())throw new Error('请先输入图表内容。');if(text.length>20000)throw new Error('图表超过 20,000 字符，请简化后重试。');if(!/^\s*(flowchart|graph|mindmap|sequenceDiagram)\b/.test(text)||/https?:|url\s*\(|%%\s*\{|^---/m.test(text))throw new Error('请使用流程图、思维导图或时序图正文，不包含外部资源或自定义配置。');return text;}
