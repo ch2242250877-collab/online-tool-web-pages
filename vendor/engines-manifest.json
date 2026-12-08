@@ -1,0 +1,9 @@
+{
+  "package": "mermaid",
+  "version": "12.4.0",
+  "source": "https://registry.npmjs.org/mermaid/-/mermaid-12.4.0.tgz",
+  "tarball_sha256": "025eb705f4cc52ea94e5e8ad606f0ad2ff4057f9e5d371044cd620088a17f515",
+  "files": 110,
+  "bytes": 5649101,
+  "distribution": "minified ESM modules and original MIT license"
+}

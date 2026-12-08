@@ -1,0 +1,458 @@
+{
+  "checkedAt": "2026-12-06",
+  "videos": [
+    {
+      "id": "7537259031811902762",
+      "title": "微软 PowerToys 的 12 个实用功能",
+      "toolIds": [
+        "powertoys"
+      ],
+      "creator": "小in分享",
+      "featured": true,
+      "url": "https://jingxuan.douyin.com/m/video/7537259031811902762"
+    },
+    {
+      "id": "7559861134040354082",
+      "title": "Windows 桌面美化教程",
+      "toolIds": [
+        "seelen-ui",
+        "rainmeter"
+      ],
+      "creator": "小in分享",
+      "featured": true,
+      "url": "https://jingxuan.douyin.com/m/video/7559861134040354082"
+    },
+    {
+      "id": "7035994224096972070",
+      "title": "程序员鱼皮的 uTools 推荐",
+      "toolIds": [
+        "utools"
+      ],
+      "creator": "程序员鱼皮",
+      "likes": "1.7 万",
+      "url": "https://www.douyin.com/video/7035994224096972070"
+    },
+    {
+      "id": "7512421052543159561",
+      "title": "10 款电脑实用软件",
+      "toolIds": [
+        "everything",
+        "anytxt",
+        "powertoys"
+      ],
+      "url": "https://www.douyin.com/video/7512421052543159561"
+    },
+    {
+      "id": "7453072304113798441",
+      "title": "Windows 鼠标演示工具推荐",
+      "toolIds": [
+        "clickshow",
+        "zoomit",
+        "obs"
+      ],
+      "url": "https://www.douyin.com/video/7453072304113798441"
+    },
+    {
+      "id": "7706201373302791283",
+      "title": "电脑新手必装软件推荐",
+      "toolIds": [
+        "everything",
+        "obs"
+      ],
+      "url": "https://www.douyin.com/video/7706201373302791283"
+    },
+    {
+      "id": "7388180629684309267",
+      "title": "Windows 解压软件对比",
+      "toolIds": [
+        "7zip",
+        "bandizip"
+      ],
+      "url": "https://www.douyin.com/video/7388180629684309267"
+    },
+    {
+      "id": "7361632801562643750",
+      "title": "网盘压缩包下载与解压入门",
+      "toolIds": [
+        "bandizip"
+      ],
+      "url": "https://www.douyin.com/video/7361632801562643750"
+    },
+    {
+      "id": "7360947850215263523",
+      "title": "五款跨设备无线传输工具",
+      "toolIds": [
+        "localsend"
+      ],
+      "url": "https://www.douyin.com/video/7360947850215263523"
+    },
+    {
+      "id": "7382071057533914380",
+      "title": "用 Snipaste 给截图标序号",
+      "toolIds": [
+        "snipaste"
+      ],
+      "likes": "35",
+      "url": "https://www.douyin.com/video/7382071057533914380"
+    },
+    {
+      "id": "7371241586589437195",
+      "title": "用 PixPin 找回截图历史",
+      "toolIds": [
+        "pixpin"
+      ],
+      "likes": "9",
+      "url": "https://www.douyin.com/video/7371241586589437195"
+    },
+    {
+      "id": "7686455531594059008",
+      "title": "用 QuickLook 按空格预览文件",
+      "toolIds": [
+        "quicklook"
+      ],
+      "url": "https://www.douyin.com/video/7686455531594059008"
+    },
+    {
+      "id": "7686286106853264655",
+      "title": "用 Lively Wallpaper 设置动态桌面",
+      "toolIds": [
+        "lively"
+      ],
+      "url": "https://www.douyin.com/video/7686286106853264655"
+    },
+    {
+      "id": "7619272178533535030",
+      "title": "uTools 插件和效率工作流介绍",
+      "toolIds": [
+        "utools"
+      ],
+      "creator": "大飞哥软件自习室",
+      "featured": true,
+      "url": "https://jingxuan.douyin.com/m/video/7619272178533535030"
+    },
+    {
+      "id": "7545100406519549230",
+      "title": "用 PDF24 在本地合并与处理 PDF",
+      "toolIds": [
+        "pdf24"
+      ],
+      "url": "https://www.douyin.com/video/7545100406519549230"
+    },
+    {
+      "id": "7701608526644284712",
+      "title": "用 Stirling PDF 合并、拆分和压缩 PDF",
+      "toolIds": [
+        "stirling-pdf"
+      ],
+      "url": "https://www.douyin.com/video/7701608526644284712"
+    },
+    {
+      "id": "7488946990571719975",
+      "title": "HandBrake 视频转码和压缩教程",
+      "toolIds": [
+        "handbrake"
+      ],
+      "url": "https://www.douyin.com/video/7488946990571719975"
+    },
+    {
+      "id": "7555855511925689626",
+      "title": "PotPlayer 播放与画面设置",
+      "toolIds": [
+        "potplayer"
+      ],
+      "url": "https://www.douyin.com/video/7555855511925689626"
+    },
+    {
+      "id": "7586251604270124315",
+      "title": "Everything 的文件搜索与筛选",
+      "toolIds": [
+        "everything"
+      ],
+      "url": "https://www.douyin.com/video/7586251604270124315"
+    },
+    {
+      "id": "7548024196455091508",
+      "title": "用 OBS Studio 搭建直播场景",
+      "toolIds": [
+        "obs"
+      ],
+      "url": "https://www.douyin.com/video/7548024196455091508"
+    }
+  ],
+  "software": [
+    {
+      "id": "utools",
+      "name": "uTools",
+      "category": "启动与搜索",
+      "summary": "用快捷键唤起搜索框，再按需用插件做 OCR、查资料和快速操作。",
+      "officialURL": "https://www.u.tools/",
+      "downloadURL": "https://www.u.tools/download/",
+      "pricing": "基础功能免费，部分服务需会员。",
+      "tags": [
+        "启动器",
+        "插件",
+        "OCR"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://www.u.tools/",
+        "https://www.u.tools/download/"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "anytxt",
+      "name": "AnyTXT Searcher",
+      "category": "启动与搜索",
+      "summary": "记不住文件名时，用正文里的词查找 PDF、Word 或文本文件。",
+      "officialURL": "https://anytxt.net/",
+      "downloadURL": "https://anytxt.net/download/",
+      "pricing": "以官网说明为准。",
+      "tags": [
+        "全文搜索",
+        "文档索引"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://anytxt.net/",
+        "https://anytxt.net/download/"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "clickshow",
+      "name": "ClickShow",
+      "category": "截图与演示",
+      "summary": "在鼠标点击的位置显示提示，录教程时观众能跟上你的操作。",
+      "officialURL": "https://github.com/cuiliang/ClickShow",
+      "downloadURL": "https://github.com/cuiliang/ClickShow/releases",
+      "pricing": "以仓库说明为准。",
+      "tags": [
+        "鼠标",
+        "教程录制"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://github.com/cuiliang/ClickShow",
+        "https://github.com/cuiliang/ClickShow/releases"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "zoomit",
+      "name": "ZoomIt",
+      "category": "截图与演示",
+      "summary": "临时放大屏幕局部并用笔迹标注，适合开会、教学和演示。",
+      "officialURL": "https://learn.microsoft.com/sysinternals/downloads/zoomit",
+      "downloadURL": "https://learn.microsoft.com/sysinternals/downloads/zoomit",
+      "pricing": "Microsoft Sysinternals 免费提供。",
+      "tags": [
+        "屏幕放大",
+        "标注"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://learn.microsoft.com/sysinternals/downloads/zoomit"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "category": "截图与演示",
+      "summary": "组合屏幕、窗口、摄像头和麦克风，用于录屏或直播。",
+      "officialURL": "https://obsproject.com/",
+      "downloadURL": "https://obsproject.com/download",
+      "pricing": "免费开源。",
+      "tags": [
+        "录屏",
+        "直播",
+        "场景切换"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://obsproject.com/",
+        "https://obsproject.com/download"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip",
+      "category": "文件整理",
+      "summary": "打开常见压缩包，或用 7z、ZIP 格式把文件打包。",
+      "officialURL": "https://www.7-zip.org/",
+      "downloadURL": "https://www.7-zip.org/download.html",
+      "pricing": "免费，主要代码以 LGPL 发布。",
+      "tags": [
+        "解压",
+        "压缩"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://www.7-zip.org/",
+        "https://www.7-zip.org/download.html"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "bandizip",
+      "name": "Bandizip",
+      "category": "文件整理",
+      "summary": "查看压缩包内容、选择性解压或新建压缩包，界面易上手。",
+      "officialURL": "https://www.bandisoft.com/bandizip/",
+      "downloadURL": "https://www.bandisoft.com/bandizip/",
+      "pricing": "有免费标准版及付费版本。",
+      "tags": [
+        "解压",
+        "压缩"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://www.bandisoft.com/bandizip/"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "snipaste",
+      "name": "Snipaste",
+      "category": "截图与演示",
+      "summary": "把截图贴在其他窗口上面，做对照、取色和临时标注。",
+      "officialURL": "https://www.snipaste.com/",
+      "downloadURL": "https://www.snipaste.com/",
+      "pricing": "有免费版和专业版。",
+      "tags": [
+        "截图",
+        "贴图",
+        "取色"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://www.snipaste.com/"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "pixpin",
+      "name": "PixPin",
+      "category": "截图与演示",
+      "summary": "截图后直接标记、贴到屏幕上，也能从历史记录里找回。",
+      "officialURL": "https://pixpin.cn/",
+      "downloadURL": "https://pixpin.cn/download/",
+      "pricing": "有免费功能和会员功能。",
+      "tags": [
+        "截图",
+        "贴图",
+        "历史记录"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://pixpin.cn/",
+        "https://pixpin.cn/download/"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "pdf24",
+      "name": "PDF24 Creator",
+      "category": "文档与媒体",
+      "summary": "在电脑上合并、拆分、压缩 PDF，适合处理不想上传的文件。",
+      "officialURL": "https://tools.pdf24.org/zh/creator",
+      "downloadURL": "https://tools.pdf24.org/zh/creator",
+      "pricing": "免费。",
+      "tags": [
+        "PDF",
+        "文档批处理"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://tools.pdf24.org/zh/creator"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "stirling-pdf",
+      "name": "Stirling PDF",
+      "category": "文档与媒体",
+      "summary": "用本地桌面版或自托管实例整理 PDF，支持提取、旋转与批量处理。",
+      "officialURL": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "downloadURL": "https://github.com/Stirling-Tools/Stirling-PDF/releases",
+      "pricing": "社区功能与商业功能以官方说明为准。",
+      "tags": [
+        "PDF",
+        "本地部署"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://github.com/Stirling-Tools/Stirling-PDF",
+        "https://github.com/Stirling-Tools/Stirling-PDF/releases"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "category": "文档与媒体",
+      "summary": "把视频转换成常用格式，可选分辨率、编码器和画质预设。",
+      "officialURL": "https://handbrake.fr/",
+      "downloadURL": "https://handbrake.fr/downloads.php",
+      "pricing": "免费开源。",
+      "tags": [
+        "视频",
+        "转码",
+        "压缩"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://handbrake.fr/",
+        "https://handbrake.fr/downloads.php"
+      ],
+      "delivery": "external-download"
+    },
+    {
+      "id": "potplayer",
+      "name": "PotPlayer",
+      "category": "文档与媒体",
+      "summary": "播放本地视频并调节字幕、音轨或硬件解码。",
+      "verifiedRequirements": ["官方页面在本次网络核验中未能稳定打开。"],
+      "officialURL": "https://potplayer.daum.net/",
+      "downloadURL": "https://potplayer.daum.net/",
+      "pricing": "以官方页面为准。",
+      "tags": [
+        "视频播放",
+        "字幕"
+      ],
+      "platform": [
+        "Windows"
+      ],
+      "sources": [
+        "https://potplayer.daum.net/"
+      ],
+      "delivery": "external-download"
+    }
+  ]
+}

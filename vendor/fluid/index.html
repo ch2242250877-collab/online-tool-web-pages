@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>流体画室</title>
+  <link rel="stylesheet" href="frame.css?v=9">
+</head>
+<body>
+  <canvas tabindex="0" aria-label="流体绘画画布，按住鼠标或手指拖动添加颜色"></canvas>
+  <details id="canvas-controls" class="canvas-controls">
+    <summary>
+      <span class="controls-closed">画布控制</span>
+      <span class="controls-open">收起控制</span>
+    </summary>
+    <div class="toolbar">
+      <button type="button" id="splash">换一幅色彩</button>
+      <button type="button" id="pause">暂停流动</button>
+      <button type="button" id="save">保存图片</button>
+      <button type="button" id="clear">清空</button>
+      <span id="status" role="status">按住拖动，画出自己的颜色</span>
+    </div>
+  </details>
+  <script src="engine.js?v=8"></script>
+  <script type="module" src="adapter.mjs?v=9"></script>
+</body>
+</html>

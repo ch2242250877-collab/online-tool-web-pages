@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-02",
+  "records": [
+    {
+      "repo": "excalidraw/excalidraw",
+      "path": "LICENSE",
+      "url": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE"
+    },
+    {
+      "repo": "nhn/tui.editor",
+      "path": "LICENSE",
+      "url": "https://github.com/nhn/tui.editor/blob/master/LICENSE"
+    }
+  ]
+}

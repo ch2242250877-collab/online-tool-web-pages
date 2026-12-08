@@ -1,0 +1,3 @@
+let diagramPromise;
+export async function diagramEngine(){diagramPromise??=import('./vendor/mermaid/mermaid.esm.min.mjs').catch(e=>{diagramPromise=null;throw e;});const {default:mermaid}=await diagramPromise;mermaid.initialize({startOnLoad:false,securityLevel:'strict',htmlLabels:false,theme:'base',fontFamily:'Microsoft YaHei, PingFang SC, sans-serif',themeVariables:{primaryColor:'#e7f0e9',primaryTextColor:'#1c3439',primaryBorderColor:'#286753',lineColor:'#286753',secondaryColor:'#e8eef7',tertiaryColor:'#f4eadd'},maxTextSize:20000,secure:['secure','securityLevel','startOnLoad','maxTextSize','htmlLabels'],flowchart:{htmlLabels:false,useMaxWidth:true}});return mermaid;}
+

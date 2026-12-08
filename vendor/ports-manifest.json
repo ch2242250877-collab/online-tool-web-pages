@@ -1,0 +1,169 @@
+{
+  "checkedAt": "2026-12-03",
+  "games": [
+    {
+      "repository": "jakesgordon/javascript-breakout",
+      "url": "https://github.com/jakesgordon/javascript-breakout",
+      "sha": "eed59e2affa9423b93d2ac8ff93061bb88b33284",
+      "stars": 78,
+      "license": "MIT code; exclude separately licensed sounds",
+      "entry": "index.html",
+      "build_required": false,
+      "port_changes": [
+        "Remove Game.loadSounds call",
+        "Make Breakout.playSound a no-op",
+        "Replace paving.jpg CSS background",
+        "Replace prev/next images with text buttons preserving IDs",
+        "Exclude all original media"
+      ],
+      "attribution": "Copyright (c) 2011, 2012, 2013, 2014, 2015, 2016 Jake Gordon and contributors; retain full LICENSE",
+      "upstreamFiles": [
+        "index.html",
+        "breakout.css",
+        "game.js",
+        "breakout.js",
+        "levels.js",
+        "LICENSE"
+      ],
+      "shipped": [
+        {
+          "file": "games/breakout/game.js",
+          "sha256": "3e9e4702525f3bf34b6b41fa4256c3ceec84afd433bbd332c5769e9833f231a4"
+        },
+        {
+          "file": "games/breakout/breakout.js",
+          "sha256": "6fc03099dfe1957e828e1efb66faf9bde73d0886c6ddc75ec8845a9ccad64345"
+        },
+        {
+          "file": "games/breakout/levels.js",
+          "sha256": "af8418ac9b3d241c477ce9a7640297956c72be520e391e819ab1a8694270ab8d"
+        },
+        {
+          "file": "games/breakout/LICENSE",
+          "sha256": "519fcdce954fdf9d2338e7dcd90378957351252cf9dbd559aa29225a06ffa1d3"
+        }
+      ]
+    },
+    {
+      "repository": "dionyziz/canvas-tetris",
+      "url": "https://github.com/dionyziz/canvas-tetris",
+      "sha": "4e497d1c858914f0a1f0818698029d1c7dad090b",
+      "stars": 447,
+      "license": "MIT",
+      "entry": "index.html",
+      "build_required": false,
+      "port_changes": [
+        "Remove audio tag",
+        "Remove clearsound.play() call in clearLines",
+        "Exclude sound/pop.ogg"
+      ],
+      "attribution": "Copyright (c) 2012 Dionysis dionyziz Zindros dionyziz@gmail.com; retain full LICENSE.md",
+      "upstreamFiles": [
+        "index.html",
+        "style.css",
+        "js/tetris.js",
+        "js/controller.js",
+        "js/render.js",
+        "LICENSE.md"
+      ],
+      "shipped": [
+        {
+          "file": "games/tetris/js/tetris.js",
+          "sha256": "3de9eed08b0471fad1dc798b2a6f2848c16ec9b091e5ca89f2025a7b3952e093"
+        },
+        {
+          "file": "games/tetris/js/render.js",
+          "sha256": "f4739e698ef1fc7e16c3361a6dc48affb99527b74e8c955f491be1f645c141d9"
+        },
+        {
+          "file": "games/tetris/LICENSE.md",
+          "sha256": "ace7108f51c4b134bde0808dfd5de433aa5007456e041f86ddc0f98796a43965"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "repository": "szimek/signature_pad",
+      "url": "https://github.com/szimek/signature_pad",
+      "version": "5.1.8",
+      "sha": "cc607bbff394fb94d17bf673871e7e3dba7a121e",
+      "stars": 12085,
+      "release_date": "2026-11-27",
+      "release_url": "https://github.com/szimek/signature_pad/releases/tag/v5.1.8",
+      "license": "MIT",
+      "runtime_bytes": 17049,
+      "runtime_dependencies": [],
+      "global": "SignaturePad",
+      "upstreamFiles": [
+        "docs/js/signature_pad.umd.min.js",
+        "LICENSE"
+      ],
+      "shipped": [
+        {
+          "file": "studio/signature_pad.umd.min.js",
+          "sha256": "6c501cee9295427bf84bfd5a1082445fc5afb074209ea2ddfdc749af3f495819"
+        },
+        {
+          "file": "studio/signature-pad-LICENSE",
+          "sha256": "c476ee9def34d91e648fb60dc7d89cc4c584179d88c731b0609d18e451e8ffbd"
+        }
+      ]
+    },
+    {
+      "repository": "bubkoo/html-to-image",
+      "url": "https://github.com/bubkoo/html-to-image",
+      "version": "1.11.13",
+      "sha": "995728147e4459a58188af51b5fcc3f8a7010207",
+      "stars": 7279,
+      "release_date": "2025-02-14",
+      "release_url": "https://github.com/bubkoo/html-to-image/releases/tag/v1.11.13",
+      "license": "MIT",
+      "runtime_bytes": 20562,
+      "runtime_dependencies": [],
+      "global": "htmlToImage",
+      "npm_tarball": "https://registry.npmjs.org/html-to-image/-/html-to-image-1.11.13.tgz",
+      "bundle_sha256": "a90b42909d80964269ef6d5f3d1e4a5a7e2a4c263a5d2a76a9e7151901343262",
+      "caveat": "Stable release selected; repository master contains v2 work. External image/font CORS restrictions still apply.",
+      "upstreamFiles": [
+        "dist/html-to-image.js",
+        "LICENSE"
+      ],
+      "shipped": [
+        {
+          "file": "studio/html-to-image.js",
+          "sha256": "a90b42909d80964269ef6d5f3d1e4a5a7e2a4c263a5d2a76a9e7151901343262"
+        },
+        {
+          "file": "studio/html-to-image-LICENSE",
+          "sha256": "9fe73723f7a9e91057f73aafc9b6a3c3b2174db2b3ddc0a3a6a8ddf2bad68e37"
+        }
+      ]
+    },
+    {
+      "repository": "PavelDoGreat/WebGL-Fluid-Simulation",
+      "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+      "sha": "a2d292931f19d9b3b9f564e23e6c32729d2121c3",
+      "stars": 16989,
+      "license": "MIT",
+      "build_required": false,
+      "port_changes": [
+        "Remove GUI, analytics, promo and remote textures",
+        "Chinese local controls, pointer intensity, generated PNG link",
+        "Pause on user request, reduced motion, hidden/offscreen",
+        "Self-hosted headline font with separate OFL",
+        "Live fluid controls with validated browser-local preferences"
+      ],
+      "shipped": [
+        {
+          "file": "fluid/engine.js",
+          "sha256": "983184a9d33383d83cb4b58cd07a8d6574e31e0311ff2cd06ebfc2cedfbe04b1"
+        },
+        {
+          "file": "fluid/LICENSE",
+          "sha256": "1be448ae1212de2bee77b4cf851ab0acea0a7f7f32d21cd73095dd94dc173f66"
+        }
+      ]
+    }
+  ]
+}

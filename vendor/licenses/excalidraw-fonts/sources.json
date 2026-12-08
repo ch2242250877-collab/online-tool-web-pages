@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-02",
+  "records": [
+    {
+      "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/packages/excalidraw/fonts/ComicShanns/index.ts",
+      "file": "ComicShanns-original-font-metadata.txt"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/packages/excalidraw/fonts/Excalifont/index.ts",
+      "file": "Excalifont-original-font-metadata.txt"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/packages/excalidraw/fonts/Xiaolai/index.ts",
+      "file": "Xiaolai-original-font-metadata.txt"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/OFL.txt",
+      "file": "nunito-OFL.txt"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/assistant/OFL.txt",
+      "file": "assistant-OFL.txt"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lilitaone/OFL.txt",
+      "file": "lilitaone-OFL.txt"
+    },
+    {
+      "url": "https://github.com/microsoft/cascadia-code/blob/main/LICENSE",
+      "file": "Cascadia-LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE",
+      "file": "Liberation-LICENSE.txt"
+    },
+    {
+      "url": "https://github.com/excalidraw/virgil/blob/main/LICENSE.md",
+      "file": "Virgil-LICENSE.txt"
+    }
+  ]
+}

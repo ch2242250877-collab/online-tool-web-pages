@@ -1,0 +1,50 @@
+.tool-logo {
+  display: block;
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 5px;
+}
+.creation-doors > a > .tool-logo,
+.daily-links a > .tool-logo {
+  width: 24px;
+  height: 24px;
+}
+.software-mark .tool-logo,
+.detail-symbol .tool-logo {
+  width: 32px;
+  height: 32px;
+}
+.software-mark svg {
+  width: 24px;
+  height: 24px;
+}
+.video-collection {
+  margin-block: 0 24px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.video-collection summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+}
+.video-collection ol {
+  padding-inline-start: 24px;
+}
+.video-collection li {
+  padding-block: 8px;
+}
+.video-tool-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 13px;
+}
+.video-collection :is(summary,a):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}

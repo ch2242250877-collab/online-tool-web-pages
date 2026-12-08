@@ -1,0 +1,750 @@
+[
+  {
+    "package": "@babel/runtime",
+    "version": "7.29.16",
+    "license": "MIT"
+  },
+  {
+    "package": "@braintree/sanitize-url",
+    "version": "6.0.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@excalidraw/excalidraw",
+    "version": "0.18.1",
+    "license": "MIT"
+  },
+  {
+    "package": "@excalidraw/laser-pointer",
+    "version": "1.3.1",
+    "license": "MIT"
+  },
+  {
+    "package": "@excalidraw/markdown-to-text",
+    "version": "0.1.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@excalidraw/mermaid-to-excalidraw",
+    "version": "2.2.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@floating-ui/core",
+    "version": "1.8.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@floating-ui/dom",
+    "version": "1.8.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@floating-ui/react-dom",
+    "version": "2.1.9",
+    "license": "MIT"
+  },
+  {
+    "package": "@floating-ui/utils",
+    "version": "0.2.12",
+    "license": "MIT"
+  },
+  {
+    "package": "@iconify/utils",
+    "version": "3.1.7",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/primitive",
+    "version": "1.1.1",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-arrow",
+    "version": "1.1.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-compose-refs",
+    "version": "1.1.1",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-context",
+    "version": "1.1.1",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-dismissable-layer",
+    "version": "1.1.5",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-focus-guards",
+    "version": "1.1.1",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-focus-scope",
+    "version": "1.1.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-id",
+    "version": "1.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-popover",
+    "version": "1.1.6",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-popper",
+    "version": "1.2.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-portal",
+    "version": "1.1.4",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-presence",
+    "version": "1.1.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-primitive",
+    "version": "2.0.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-slot",
+    "version": "1.1.2",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-use-callback-ref",
+    "version": "1.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-use-controllable-state",
+    "version": "1.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-use-escape-keydown",
+    "version": "1.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-use-layout-effect",
+    "version": "1.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@radix-ui/react-use-size",
+    "version": "1.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@toast-ui/editor",
+    "version": "3.2.3",
+    "license": "MIT"
+  },
+  {
+    "package": "@upsetjs/venn.js",
+    "version": "2.0.0",
+    "license": "MIT"
+  },
+  {
+    "package": "@vscode/markdown-it-katex",
+    "version": "1.1.2",
+    "license": "MIT"
+  },
+  {
+    "package": "aria-hidden",
+    "version": "1.2.6",
+    "license": "MIT"
+  },
+  {
+    "package": "browser-fs-access",
+    "version": "0.29.1",
+    "license": "Apache-2.0"
+  },
+  {
+    "package": "canvas-roundrect-polyfill",
+    "version": "0.0.1",
+    "license": "MIT"
+  },
+  {
+    "package": "clsx",
+    "version": "1.1.1",
+    "license": "MIT"
+  },
+  {
+    "package": "cose-base",
+    "version": "1.0.3",
+    "license": "MIT"
+  },
+  {
+    "package": "crc-32",
+    "version": "0.3.0",
+    "license": "Apache-2.0"
+  },
+  {
+    "package": "cytoscape",
+    "version": "3.35.0",
+    "license": "MIT"
+  },
+  {
+    "package": "cytoscape-cose-bilkent",
+    "version": "4.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "cytoscape-fcose",
+    "version": "2.2.0",
+    "license": "MIT"
+  },
+  {
+    "package": "d3",
+    "version": "7.9.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-array",
+    "version": "3.2.5",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-axis",
+    "version": "3.0.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-brush",
+    "version": "3.0.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-chord",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-color",
+    "version": "3.1.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-contour",
+    "version": "4.0.3",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-delaunay",
+    "version": "6.0.6",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-dispatch",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-drag",
+    "version": "3.0.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-dsv",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-ease",
+    "version": "3.0.2",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "package": "d3-fetch",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-force",
+    "version": "3.0.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-format",
+    "version": "3.1.3",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-geo",
+    "version": "3.1.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-hierarchy",
+    "version": "3.1.3",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-interpolate",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-path",
+    "version": "3.1.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-polygon",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-quadtree",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-random",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-sankey",
+    "version": "0.12.3",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "package": "d3-scale",
+    "version": "4.0.3",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-scale-chromatic",
+    "version": "3.1.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-selection",
+    "version": "3.0.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-shape",
+    "version": "3.2.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-time",
+    "version": "3.1.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-time-format",
+    "version": "4.1.1",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-timer",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-transition",
+    "version": "3.0.2",
+    "license": "ISC"
+  },
+  {
+    "package": "d3-zoom",
+    "version": "3.0.1",
+    "license": "ISC"
+  },
+  {
+    "package": "dagre-d3-es",
+    "version": "7.0.14",
+    "license": "MIT"
+  },
+  {
+    "package": "dayjs",
+    "version": "1.11.23",
+    "license": "MIT"
+  },
+  {
+    "package": "detect-node-es",
+    "version": "1.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "dompurify",
+    "version": "3.5.0",
+    "license": "(MPL-2.0 OR Apache-2.0)"
+  },
+  {
+    "package": "entities",
+    "version": "4.5.0",
+    "license": "BSD-2-Clause"
+  },
+  {
+    "package": "es-toolkit",
+    "version": "1.53.2",
+    "license": "MIT"
+  },
+  {
+    "package": "es6-promise-pool",
+    "version": "2.5.0",
+    "license": "MIT"
+  },
+  {
+    "package": "fastdom",
+    "version": "1.0.12",
+    "license": "MIT"
+  },
+  {
+    "package": "fractional-indexing",
+    "version": "3.2.0",
+    "license": "CC0-1.0"
+  },
+  {
+    "package": "fuzzy",
+    "version": "0.1.3"
+  },
+  {
+    "package": "get-nonce",
+    "version": "1.0.1",
+    "license": "MIT"
+  },
+  {
+    "package": "hachure-fill",
+    "version": "0.5.2",
+    "license": "MIT"
+  },
+  {
+    "package": "image-blob-reduce",
+    "version": "3.0.1",
+    "license": "MIT"
+  },
+  {
+    "package": "jotai",
+    "version": "2.11.0",
+    "license": "MIT"
+  },
+  {
+    "package": "jotai-scope",
+    "version": "0.7.2",
+    "license": "MIT"
+  },
+  {
+    "package": "katex",
+    "version": "0.16.47",
+    "license": "MIT"
+  },
+  {
+    "package": "khroma",
+    "version": "2.1.0"
+  },
+  {
+    "package": "layout-base",
+    "version": "1.0.2",
+    "license": "MIT"
+  },
+  {
+    "package": "linkify-it",
+    "version": "5.0.2",
+    "license": "MIT"
+  },
+  {
+    "package": "lodash-es",
+    "version": "4.17.21",
+    "license": "MIT"
+  },
+  {
+    "package": "lodash.debounce",
+    "version": "4.0.8",
+    "license": "MIT"
+  },
+  {
+    "package": "lodash.throttle",
+    "version": "4.1.1",
+    "license": "MIT"
+  },
+  {
+    "package": "markdown-it",
+    "version": "14.3.3",
+    "license": "MIT"
+  },
+  {
+    "package": "markdown-it-ins",
+    "version": "4.0.0",
+    "license": "MIT"
+  },
+  {
+    "package": "markdown-it-mark",
+    "version": "4.0.0",
+    "license": "MIT"
+  },
+  {
+    "package": "markdown-it-sub",
+    "version": "2.0.0",
+    "license": "MIT"
+  },
+  {
+    "package": "markdown-it-sup",
+    "version": "2.0.0",
+    "license": "MIT"
+  },
+  {
+    "package": "marked",
+    "version": "16.4.2",
+    "license": "MIT"
+  },
+  {
+    "package": "markmap-common",
+    "version": "0.18.9",
+    "license": "MIT"
+  },
+  {
+    "package": "markmap-html-parser",
+    "version": "0.18.11",
+    "license": "MIT"
+  },
+  {
+    "package": "markmap-lib",
+    "version": "0.18.13",
+    "license": "MIT"
+  },
+  {
+    "package": "markmap-view",
+    "version": "0.18.13",
+    "license": "MIT"
+  },
+  {
+    "package": "mdurl",
+    "version": "2.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "mermaid",
+    "version": "11.17.2",
+    "license": "MIT"
+  },
+  {
+    "package": "nanoid",
+    "version": "3.3.3",
+    "license": "MIT"
+  },
+  {
+    "package": "open-color",
+    "version": "1.9.1",
+    "license": "MIT"
+  },
+  {
+    "package": "orderedmap",
+    "version": "2.1.1",
+    "license": "MIT"
+  },
+  {
+    "package": "pako",
+    "version": "2.0.3",
+    "license": "(MIT AND Zlib)"
+  },
+  {
+    "package": "path-data-parser",
+    "version": "0.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "perfect-freehand",
+    "version": "1.2.0",
+    "license": "MIT"
+  },
+  {
+    "package": "pica",
+    "version": "7.1.1",
+    "license": "MIT"
+  },
+  {
+    "package": "png-chunk-text",
+    "version": "1.0.0",
+    "license": "MIT"
+  },
+  {
+    "package": "png-chunks-encode",
+    "version": "1.0.0",
+    "license": "MIT"
+  },
+  {
+    "package": "png-chunks-extract",
+    "version": "1.0.0",
+    "license": "MIT"
+  },
+  {
+    "package": "points-on-curve",
+    "version": "1.0.1",
+    "license": "MIT"
+  },
+  {
+    "package": "points-on-path",
+    "version": "0.2.1",
+    "license": "MIT"
+  },
+  {
+    "package": "prosemirror-commands",
+    "version": "1.7.2",
+    "license": "MIT"
+  },
+  {
+    "package": "prosemirror-history",
+    "version": "1.5.2",
+    "license": "MIT"
+  },
+  {
+    "package": "prosemirror-inputrules",
+    "version": "1.7.0",
+    "license": "MIT"
+  },
+  {
+    "package": "prosemirror-keymap",
+    "version": "1.2.3",
+    "license": "MIT"
+  },
+  {
+    "package": "prosemirror-model",
+    "version": "1.25.13",
+    "license": "MIT"
+  },
+  {
+    "package": "prosemirror-state",
+    "version": "1.4.4",
+    "license": "MIT"
+  },
+  {
+    "package": "prosemirror-transform",
+    "version": "1.12.7",
+    "license": "MIT"
+  },
+  {
+    "package": "prosemirror-view",
+    "version": "1.44.0",
+    "license": "MIT"
+  },
+  {
+    "package": "punycode.js",
+    "version": "2.3.1",
+    "license": "MIT"
+  },
+  {
+    "package": "react",
+    "version": "19.3.1",
+    "license": "MIT"
+  },
+  {
+    "package": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT"
+  },
+  {
+    "package": "react-remove-scroll",
+    "version": "2.7.2",
+    "license": "MIT"
+  },
+  {
+    "package": "react-remove-scroll-bar",
+    "version": "2.3.8",
+    "license": "MIT"
+  },
+  {
+    "package": "react-style-singleton",
+    "version": "2.2.3",
+    "license": "MIT"
+  },
+  {
+    "package": "rope-sequence",
+    "version": "1.3.4",
+    "license": "MIT"
+  },
+  {
+    "package": "roughjs",
+    "version": "4.6.4",
+    "license": "MIT"
+  },
+  {
+    "package": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT"
+  },
+  {
+    "package": "sliced",
+    "version": "1.0.1",
+    "license": "MIT"
+  },
+  {
+    "package": "stylis",
+    "version": "4.4.0",
+    "license": "MIT"
+  },
+  {
+    "package": "ts-dedent",
+    "version": "2.3.0",
+    "license": "MIT"
+  },
+  {
+    "package": "tslib",
+    "version": "2.9.1",
+    "license": "0BSD"
+  },
+  {
+    "package": "tunnel-rat",
+    "version": "0.1.2",
+    "license": "MIT"
+  },
+  {
+    "package": "uc.micro",
+    "version": "2.1.0",
+    "license": "MIT"
+  },
+  {
+    "package": "use-callback-ref",
+    "version": "1.3.3",
+    "license": "MIT"
+  },
+  {
+    "package": "use-sidecar",
+    "version": "1.1.3",
+    "license": "MIT"
+  },
+  {
+    "package": "use-sync-external-store",
+    "version": "1.7.0",
+    "license": "MIT"
+  },
+  {
+    "package": "uuid",
+    "version": "14.0.3",
+    "license": "MIT"
+  },
+  {
+    "package": "w3c-keyname",
+    "version": "2.2.8",
+    "license": "MIT"
+  },
+  {
+    "package": "yaml",
+    "version": "2.9.1",
+    "license": "ISC"
+  },
+  {
+    "package": "zustand",
+    "version": "4.5.7",
+    "license": "MIT"
+  }
+]

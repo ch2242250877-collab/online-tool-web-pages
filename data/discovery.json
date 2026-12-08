@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-12-02",
+  "locale": "zh-CN",
+  "scope": "官方来源核验；不安装软件，不提供未经核验的包管理器命令。",
+  "designReferences": [
+    {
+      "id": "shadcn-ui", "name": "shadcn/ui", "repoURL": "https://github.com/shadcn-ui/ui", "officialURL": "https://ui.shadcn.com",
+      "stars": 129716, "starsObservedAt": "2026-12-02T06:40:36Z", "starsSourceURL": "https://api.github.com/repos/shadcn-ui/ui", "license": "MIT",
+      "verifiedPurpose": "可组合、可定制的无障碍 UI 组件。",
+      "designTakeaway": "建议借鉴：低饱和中性色、明确的字重层级、克制边框、统一按钮和详情抽屉；将工具详情留在站内。",
+      "takeawayIsInterpretation": true
+    },
+    {
+      "id": "magic-ui", "name": "Magic UI", "repoURL": "https://github.com/magicuidesign/magicui", "officialURL": "https://magicui.design",
+      "stars": 23798, "starsObservedAt": "2026-12-02T06:40:38Z", "starsSourceURL": "https://api.github.com/repos/magicuidesign/magicui", "license": "MIT",
+      "verifiedPurpose": "提供可以复制使用的动画组件与视觉效果。",
+      "designTakeaway": "建议借鉴：仅在首页焦点、选中反馈和内容进入时使用轻动效；软件列表保持稳定、易扫读。",
+      "takeawayIsInterpretation": true
+    },
+    {
+      "id": "headless-ui", "name": "Headless UI", "repoURL": "https://github.com/tailwindlabs/headlessui", "officialURL": "https://headlessui.com",
+      "stars": 28857, "starsObservedAt": "2026-12-02T06:40:39Z", "starsSourceURL": "https://api.github.com/repos/tailwindlabs/headlessui", "license": "MIT",
+      "verifiedPurpose": "无预设样式的无障碍交互组件，与 Tailwind CSS 配合使用。",
+      "designTakeaway": "建议借鉴交互方式：可键盘操作的搜索、分类切换、菜单、弹窗和焦点管理；它不是现成视觉主题。",
+      "takeawayIsInterpretation": true
+    }
+  ],
+  "software": [
+    {
+      "id": "deskbox", "name": "DeskBox", "summary": "把桌面文件、待办和常用信息放进可折叠的小组件。", "category": "桌面整理", "platform": ["Windows 10", "Windows 11"],
+      "license": "1.6.0 起 GPL-3.0-only + Commercial 双许可；独立 .dbxwidget 自定义组件有 copyleft 豁免。", "pricing": "Direct 安装包免费；Microsoft Store 为付费支持渠道。",
+      "repoURL": "https://github.com/Tianyu199509/DeskBox", "officialURL": "https://deskbox.fun/", "downloadURL": "https://github.com/Tianyu199509/DeskBox/releases/latest",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": ["官方提供 x64 与 ARM64 安装包；按设备架构选择。"],
+      "tags": ["桌面收纳", "小组件", "待办", "剪贴板", "全局搜索"], "priority": 1, "delivery": "external-download",
+      "sources": ["https://github.com/Tianyu199509/DeskBox", "https://deskbox.fun/en/help/what-is-deskbox/", "https://deskbox.fun/en/help/choose-installer/"]
+    },
+    {
+      "id": "flow-launcher", "name": "Flow Launcher", "summary": "用键盘快速启动应用、搜索文件，并通过插件执行常用动作。", "category": "启动与搜索", "platform": ["Windows"], "license": "MIT", "pricing": null,
+      "repoURL": "https://github.com/Flow-Launcher/Flow.Launcher", "officialURL": "https://www.flowlauncher.com/", "downloadURL": "https://github.com/Flow-Launcher/Flow.Launcher/releases/latest",
+      "portable": true, "adminRequirement": null, "verifiedRequirements": [], "tags": ["启动器", "键盘操作", "插件", "文件搜索"], "priority": 1, "delivery": "external-download",
+      "sources": ["https://github.com/Flow-Launcher/Flow.Launcher", "https://api.github.com/repos/Flow-Launcher/Flow.Launcher"]
+    },
+    {
+      "id": "everything", "name": "Everything", "summary": "输入文件名片段，快速找回散落在硬盘里的文件与文件夹。", "category": "启动与搜索", "platform": ["Windows"], "license": "官方提供免费使用许可；此处不宣称其开源。", "pricing": "免费",
+      "repoURL": null, "officialURL": "https://www.voidtools.com/", "downloadURL": "https://www.voidtools.com/downloads/",
+      "portable": true, "adminRequirement": "NTFS 索引需 Everything 服务，或以管理员身份运行；安装服务后可使用标准用户运行界面。", "verifiedRequirements": [],
+      "tags": ["文件名搜索", "即时索引", "便携版"], "priority": 1, "delivery": "external-download",
+      "sources": ["https://www.voidtools.com/", "https://www.voidtools.com/downloads/", "https://www.voidtools.com/faq/", "https://www.voidtools.com/License.txt"]
+    },
+    {
+      "id": "powertoys", "name": "Microsoft PowerToys", "summary": "用 FancyZones、置顶、取色、批量重命名等工具改善日常 Windows 操作。", "category": "效率工具箱", "platform": ["Windows"], "license": "MIT", "pricing": null,
+      "repoURL": "https://github.com/microsoft/PowerToys", "officialURL": "https://learn.microsoft.com/en-us/windows/powertoys/", "downloadURL": "https://github.com/microsoft/PowerToys/releases/latest",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": ["下载时区分处理器架构和 per-user / machine-wide 安装范围。"],
+      "tags": ["窗口分区", "置顶", "取色", "批量重命名", "快捷键"], "priority": 1, "delivery": "external-download",
+      "sources": ["https://github.com/microsoft/PowerToys", "https://learn.microsoft.com/en-us/windows/powertoys/install", "https://api.github.com/repos/microsoft/PowerToys"]
+    },
+    {
+      "id": "quicklook", "name": "QuickLook", "summary": "在资源管理器选中文件后按空格，先预览再决定是否打开。", "category": "文件预览", "platform": ["Windows"], "license": "GPL-3.0", "pricing": null,
+      "repoURL": "https://github.com/QL-Win/QuickLook", "officialURL": "https://quicklookapp.vercel.app/", "downloadURL": "https://github.com/QL-Win/QuickLook/releases/latest",
+      "portable": true, "adminRequirement": null, "verifiedRequirements": ["官方对比表：Store 版不提供便携模式，Installer / Nightly 提供。"],
+      "tags": ["空格预览", "图片", "文档", "减少打开应用"], "priority": 1, "delivery": "external-download",
+      "sources": ["https://github.com/QL-Win/QuickLook", "https://api.github.com/repos/QL-Win/QuickLook"]
+    },
+    {
+      "id": "lively", "name": "Lively Wallpaper", "summary": "把视频、网页和互动内容设为桌面动态壁纸。", "category": "桌面美化", "platform": ["Windows"], "license": "GPL-3.0", "pricing": "免费；官方说明没有付费功能墙。",
+      "repoURL": "https://github.com/lively-community/lively", "officialURL": "https://livelywallpaper.net/", "downloadURL": "https://github.com/lively-community/lively/releases/latest",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": [], "tags": ["动态壁纸", "互动桌面", "全屏时暂停"], "priority": 1, "delivery": "external-download",
+      "sources": ["https://github.com/lively-community/lively", "https://api.github.com/repos/lively-community/lively"], "verificationNote": "旧仓库 rocksdanister/lively 已重定向到 lively-community/lively。"
+    },
+    {
+      "id": "translucenttb", "name": "TranslucentTB", "summary": "为 Windows 任务栏设置透明、半透明等外观。", "category": "桌面美化", "platform": ["Windows"], "license": "GPL-3.0", "pricing": "免费",
+      "repoURL": "https://github.com/TranslucentTB/TranslucentTB", "officialURL": "https://translucenttb.github.io/", "downloadURL": "https://github.com/TranslucentTB/TranslucentTB/releases/latest",
+      "portable": true, "adminRequirement": null, "verifiedRequirements": ["官方注明 GitHub 的 TranslucentTB.zip 便携版仅支持 Windows 11。"],
+      "tags": ["任务栏", "透明效果", "轻量美化"], "priority": 2, "delivery": "external-download", "sources": ["https://github.com/TranslucentTB/TranslucentTB"]
+    },
+    {
+      "id": "auto-dark-mode", "name": "Auto Dark Mode", "summary": "按时间、日出日落或环境光自动切换 Windows 明暗主题。", "category": "桌面美化", "platform": ["Windows 10", "Windows 11"], "license": "GPL-3.0", "pricing": null,
+      "repoURL": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode", "officialURL": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode", "downloadURL": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/releases/latest",
+      "portable": null, "adminRequirement": "官方 README 明确说明无需管理员权限。", "verifiedRequirements": [],
+      "tags": ["深色模式", "定时切换", "壁纸切换", "日出日落"], "priority": 2, "delivery": "external-download", "sources": ["https://github.com/AutoDarkMode/Windows-Auto-Night-Mode", "https://api.github.com/repos/AutoDarkMode/Windows-Auto-Night-Mode"]
+    },
+    {
+      "id": "files", "name": "Files", "summary": "用标签页、双栏和文件标签整理文件，适合经常跨目录搬运资料。", "category": "文件管理", "platform": ["Windows"], "license": "仓库提供 MIT 与 MPL-2.0 许可文件；具体代码以对应许可为准。", "pricing": "Microsoft Store 为付费支持渠道；官方也提供 classic installer。",
+      "repoURL": "https://github.com/files-community/Files", "officialURL": "https://files.community/", "downloadURL": "https://files.community/download",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": [], "tags": ["文件管理器", "双栏", "标签页", "文件标签"], "priority": 2, "delivery": "external-download",
+      "sources": ["https://github.com/files-community/Files", "https://files.community/download"]
+    },
+    {
+      "id": "ditto", "name": "Ditto", "summary": "保存复制过的内容，需要时搜索并再次粘贴。", "category": "剪贴板", "platform": ["Windows"], "license": "GPL-3.0", "pricing": null,
+      "repoURL": "https://github.com/sabrogden/Ditto", "officialURL": "https://ditto-cp.sourceforge.io/", "downloadURL": "https://github.com/sabrogden/Ditto/releases/latest",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": [], "tags": ["剪贴板历史", "重复粘贴", "搜索"], "priority": 2, "delivery": "external-download",
+      "sources": ["https://github.com/sabrogden/Ditto", "https://api.github.com/repos/sabrogden/Ditto"]
+    },
+    {
+      "id": "sharex", "name": "ShareX", "summary": "快捷截图、录屏并处理图片，让记录和分享步骤更少。", "category": "截图与录屏", "platform": ["Windows"], "license": "GPL-3.0", "pricing": "免费",
+      "repoURL": "https://github.com/ShareX/ShareX", "officialURL": "https://getsharex.com/", "downloadURL": "https://github.com/ShareX/ShareX/releases/latest",
+      "portable": true, "adminRequirement": null, "verifiedRequirements": [], "tags": ["截图", "录屏", "OCR", "图片处理"], "priority": 2, "delivery": "external-download",
+      "sources": ["https://getsharex.com/", "https://github.com/ShareX/ShareX", "https://api.github.com/repos/ShareX/ShareX"]
+    },
+    {
+      "id": "localsend", "name": "LocalSend", "summary": "在同一局域网的电脑和手机之间传文件与文本。", "category": "文件传输", "platform": ["Windows", "macOS", "Linux", "Android", "iOS"], "license": "Apache-2.0", "pricing": "免费",
+      "repoURL": "https://github.com/localsend/localsend", "officialURL": "https://localsend.org/", "downloadURL": "https://localsend.org/download",
+      "portable": true, "adminRequirement": null, "verifiedRequirements": ["设备需通过本地网络通信；无需互联网连接或第三方传输服务器。"],
+      "tags": ["局域网", "跨平台", "手机传电脑", "便携版"], "priority": 2, "delivery": "external-download", "sources": ["https://github.com/localsend/localsend", "https://localsend.org/download"]
+    },
+    {
+      "id": "altsnap", "name": "AltSnap", "summary": "按住 Alt，在窗口内部拖动即可移动或调整窗口大小。", "category": "窗口管理", "platform": ["Windows"], "license": "GPL-3.0", "pricing": null,
+      "repoURL": "https://github.com/RamonUnch/AltSnap", "officialURL": "https://github.com/RamonUnch/AltSnap", "downloadURL": "https://github.com/RamonUnch/AltSnap/releases/latest",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": [], "tags": ["窗口拖动", "窗口缩放", "Alt 快捷操作"], "priority": 2, "delivery": "external-download",
+      "sources": ["https://github.com/RamonUnch/AltSnap", "https://api.github.com/repos/RamonUnch/AltSnap"]
+    },
+    {
+      "id": "rainmeter", "name": "Rainmeter", "summary": "在桌面放置可定制的硬件监控、时钟和音频可视化皮肤。", "category": "桌面美化", "platform": ["Windows"], "license": "GPL-2.0", "pricing": "免费",
+      "repoURL": "https://github.com/rainmeter/rainmeter", "officialURL": "https://www.rainmeter.net/", "downloadURL": "https://www.rainmeter.net/",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": [], "tags": ["桌面皮肤", "硬件监控", "音频可视化"], "priority": 3, "delivery": "external-download",
+      "sources": ["https://www.rainmeter.net/", "https://github.com/rainmeter/rainmeter"]
+    },
+    {
+      "id": "eartrumpet", "name": "EarTrumpet", "summary": "分别调整每个应用的音量，并把应用切换到不同播放设备。", "category": "声音控制", "platform": ["Windows 10", "Windows 11"], "license": "自定义许可：MIT 文本附带 Excluded Entities 限制，不应标成纯 MIT。", "pricing": null,
+      "repoURL": "https://github.com/File-New-Project/EarTrumpet", "officialURL": "https://eartrumpet.app/", "downloadURL": "https://eartrumpet.app/",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": [], "tags": ["分应用音量", "播放设备", "系统托盘"], "priority": 2, "delivery": "external-download",
+      "sources": ["https://github.com/File-New-Project/EarTrumpet", "https://github.com/File-New-Project/EarTrumpet/blob/master/LICENSE"]
+    },
+    {
+      "id": "seelen-ui", "name": "Seelen UI", "summary": "把 Dock、顶部栏、平铺窗口和小组件组合成自己的 Windows 桌面。", "category": "桌面美化", "platform": ["Windows 10", "Windows 11"], "license": "AGPL-3.0", "pricing": null,
+      "repoURL": "https://github.com/eythaann/Seelen-UI", "officialURL": "https://seelen.io/", "downloadURL": "https://github.com/eythaann/Seelen-UI/releases/latest",
+      "portable": null, "adminRequirement": null, "verifiedRequirements": [], "tags": ["Dock", "平铺窗口", "顶部栏", "桌面定制"], "priority": 3, "delivery": "external-download",
+      "sources": ["https://seelen.io/", "https://github.com/eythaann/Seelen-UI", "https://api.github.com/repos/eythaann/Seelen-UI"]
+    }
+  ],
+  "websites": [
+    {"id": "excalidraw", "name": "Excalidraw", "summary": "随手画流程、界面草图和关系图，也能邀请他人协作。", "category": "画图与思考", "officialURL": "https://excalidraw.com/", "repoURL": "https://github.com/excalidraw/excalidraw", "origin": "Excalidraw 官方开源项目", "delivery": "external-web-app", "tags": ["白板", "手绘风", "协作"], "sources": ["https://github.com/excalidraw/excalidraw", "https://excalidraw.com/"]},
+    {"id": "squoosh", "name": "Squoosh", "summary": "在浏览器中比较压缩前后的图片，把大图变小。", "category": "图片工具", "officialURL": "https://squoosh.app/", "repoURL": "https://github.com/GoogleChromeLabs/squoosh", "origin": "GoogleChromeLabs 官方开源项目", "delivery": "external-web-app", "tags": ["图片压缩", "格式转换", "本地处理"], "privacyNote": "官方说明图片压缩在本地进行；站点仍使用 Google Analytics 收集访问和尺寸数据。", "sources": ["https://squoosh.app/", "https://github.com/GoogleChromeLabs/squoosh"]},
+    {"id": "chrome-music-lab", "name": "Chrome Music Lab", "summary": "用节奏、旋律和声音实验理解音乐，也适合轻松创作。", "category": "音乐实验", "officialURL": "https://musiclab.chromeexperiments.com/", "repoURL": null, "origin": "Google Chrome Experiments", "delivery": "external-web-app", "tags": ["音乐", "互动实验", "创作"], "sources": ["https://musiclab.chromeexperiments.com/About"]},
+    {"id": "evolution-of-trust", "name": "The Evolution of Trust", "summary": "通过互动游戏理解合作、信任和博弈论。", "category": "互动学习", "officialURL": "https://ncase.me/trust/", "repoURL": "https://github.com/ncase/trust", "origin": "Nicky Case 官方网站与代码仓库", "delivery": "external-web-app", "tags": ["博弈论", "互动故事", "思考"], "sources": ["https://github.com/ncase/trust", "https://ncase.me/trust/"]},
+    {"id": "neal-fun", "name": "Neal.fun", "summary": "打开 Neal 制作的小型网页游戏和互动作品，休息时探索一个新点子。", "category": "趣味探索", "officialURL": "https://neal.fun/", "repoURL": null, "origin": "创作者 Neal 的官方作品站", "delivery": "external-web-app", "tags": ["网页游戏", "创意", "碎片休息"], "sources": ["https://neal.fun/", "https://neal.fun/infinite-craft/"]},
+    {"id": "radio-garden", "name": "Radio Garden", "summary": "转动地球，收听来自不同地方的在线电台。", "category": "声音与探索", "officialURL": "https://radio.garden/", "repoURL": null, "origin": "Radio Garden 官方网站", "delivery": "external-web-app", "tags": ["电台", "世界探索", "背景声音"], "sources": ["https://radio.garden/"]}
+  ],
+  "nativeFeatureCandidates": [
+    {"id": "command-search", "name": "站内命令搜索", "utility": "按名称、用途、标签统一搜索软件、Skill、Agent 和游戏，键盘即可打开详情。", "delivery": "site-native", "boundary": "只索引站内数据，不能搜索用户整块硬盘。"},
+    {"id": "pin-board", "name": "我的常用", "utility": "把软件、Skill、Agent 和网页固定到首页，按最近使用排序。", "delivery": "site-native", "boundary": "可用 localStorage 保存；无账号同步时仅当前浏览器有效。"},
+    {"id": "focus-timer", "name": "专注计时", "utility": "直接开始 25 分钟专注和短休息，保存本地完成记录。", "delivery": "site-native", "boundary": "浏览器计时；后台和休眠会受浏览器调度影响，使用结束时间重新校准。"},
+    {"id": "scratchpad", "name": "随手记", "utility": "无需跳转就能写临时笔记、复制和导出文本。", "delivery": "site-native", "boundary": "本地存储不等于跨设备备份。"},
+    {"id": "json-workbench", "name": "JSON 格式化", "utility": "粘贴 JSON 后格式化、压缩并定位解析错误。", "delivery": "site-native", "boundary": "纯浏览器处理即可，不应上传用户内容。"},
+    {"id": "palette", "name": "配色小工具", "utility": "选择主题色、预览明暗搭配，并复制 HEX 色值。", "delivery": "site-native", "boundary": "可改变本站主题；不能修改 Windows 系统主题或任务栏。"}
+  ],
+  "implementationGuidance": {
+    "topPrioritySoftware": ["deskbox", "flow-launcher", "everything", "powertoys", "quicklook", "lively"],
+    "topPriorityNative": ["command-search", "pin-board", "focus-timer", "scratchpad"],
+    "softwareCardAction": "查看详情",
+    "softwareDetailPrimaryAction": "前往官方下载",
+    "webCardAction": "了解玩法",
+    "rules": ["软件简介、分类、适合谁、快捷使用方式和来源在站内详情显示。", "只有实际下载安装时离开本站，不把每张卡直接变成外链。", "未核验字段为 null，界面隐藏，不显示推测的免管理员或便携标签。", "动态壁纸、系统任务栏和全盘索引需要 Windows 原生软件；普通网页无法直接替代。", "浏览器读取剪贴板需用户操作和权限，也不能持续读取 Windows 全局剪贴板历史。", "星数是 2026-12-02 的快照，不标成实时数据。"]
+  }
+}

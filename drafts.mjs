@@ -1,0 +1,5 @@
+let dbPromise;
+function db(){return dbPromise??=new Promise((resolve,reject)=>{const req=indexedDB.open('suishou-workspace',1);req.onupgradeneeded=()=>req.result.createObjectStore('drafts');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}
+export async function getDraft(key){try{const d=await db();return await new Promise((resolve,reject)=>{const req=d.transaction('drafts').objectStore('drafts').get(key);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}catch{return undefined;}}
+export async function setDraft(key,value){const d=await db();return new Promise((resolve,reject)=>{const tx=d.transaction('drafts','readwrite');tx.objectStore('drafts').put(value,key);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});}
+export async function allDrafts(){const d=await db();return new Promise((resolve,reject)=>{const out={};const req=d.transaction('drafts').objectStore('drafts').openCursor();req.onsuccess=()=>{const c=req.result;if(c){out[c.key]=c.value;c.continue();}else resolve(out);};req.onerror=()=>reject(req.error);});}
