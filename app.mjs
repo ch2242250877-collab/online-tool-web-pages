@@ -11,7 +11,7 @@ import {tools,projects,formatStars,searchTools,checkedAt} from './core.mjs?v=18'
 import {icon,esc,toast,copy,storeGet,storeSet} from './ui.mjs';
 import {mountTool} from './panels.mjs?v=18';
 import {mountNotes} from './native-tools.mjs?v=15';
-import {mountXhsCollection} from './xhs-collection.mjs';
+import {mountXhsCollection} from './xhs-collection.mjs?v=20';
 const root=document.querySelector('#app');root.innerHTML='<div class="startup">正在加载工作台…</div>';
 const json=async path=>{const r=await fetch(path);if(!r.ok)throw Error('暂时无法加载数据，请稍后重试。');return r.json();};
 async function readHostedRankings() {
