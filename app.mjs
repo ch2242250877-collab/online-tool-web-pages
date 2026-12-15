@@ -3,7 +3,7 @@ import {renderGuide} from './guide.mjs?v=15';
 import {repoIntro} from './repo-intros.mjs';
 import {toolLogo} from './tool-logos.mjs';
 import {linkVideoSources,renderVideoSources,renderVideoCollection} from './video-tools.mjs';
-import {mountCanvasHome} from './canvas-home.mjs?v=22';
+import {mountCanvasHome} from './canvas-home.mjs?v=23';
 import {applyLook} from './appearance.mjs?v=15';
 import {settingsPage} from './settings.mjs?v=19';
 import {getSitePreferences} from './site-preferences.mjs?v=13';
